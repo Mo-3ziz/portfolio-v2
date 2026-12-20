@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عزيز — مونتير وموشن جرافيك</title>
+<meta name="description" content="محمد عزيز — مونتير وموشن جرافيك. ريلز، توكينج هيد، حلقات وثائقية وإعلانات. عربي وإنجليزي.">
+<meta name="theme-color" content="#040B11">
+<meta property="og:title" content="عزيز — مونتير وموشن جرافيك">
+<meta property="og:description" content="قص على نبض الكلام، نص عربي يتقرأ، وجرافيك بيشرح. أعمال مختارة وخدمات وأسعار.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mo-3ziz.github.io/portfolio-v2/">
+<meta property="og:site_name" content="Mohammed Aziz">
+<meta property="og:image" content="https://mo-3ziz.github.io/assets/img/reel-poster.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mo-3ziz.github.io/assets/img/reel-poster.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="scroll-bar" id="scrollBar" aria-hidden="true"><i></i></div>
+<div class="cursor" id="cursor" aria-hidden="true"><span class="cur-dot"></span><span class="cur-ring"></span></div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Mohammed Aziz">
+    <img class="logo" src="assets/img/logo-mohammed-aziz.svg" alt="Mohammed Aziz" width="174" height="15">
+  </a>
+  <nav class="nav-links" id="navLinks" aria-label="التنقل">
+    <a href="#work" data-en="Work">الشغل</a>
+    <a href="#craft" data-en="Craft">الطريقة</a>
+    <a href="#services" data-en="Services">الخدمات</a>
+    <a href="#prices" data-en="Pricing">الأسعار</a>
+    <a href="#about" data-en="About">عني</a>
+    <a href="#contact" data-en="Contact">تواصل</a>
+  </nav>
+  <div class="nav-right">
+    <button class="lang" id="langBtn" type="button" aria-label="Switch language">EN</button>
+    <a class="btn btn-sm" href="#contact" data-en="Hire me">اطلب شغل</a>
+    <button class="burger" id="burger" type="button" aria-label="القائمة" aria-expanded="false"><i></i><i></i></button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="hero-pin" id="heroPin">
+      <div class="stage">
+        <div class="stage-bg" aria-hidden="true">
+          <span class="glow"></span>
+          <span class="mark">عزيز</span>
+          <span class="grid-lines"></span>
+        </div>
+
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">
+              <span class="pulse"></span>
+              <span data-en="Video editor &amp; motion designer — clients across the Middle East">مونتير وموشن جرافيك — شغل مع عملاء في الشرق الأوسط</span>
+            </p>
+            <h1 class="hero-title">
+              <span class="line"><span data-en="I cut on the beat">بقصّ على نبض</span></span>
+              <span class="line"><span data-en="of the voice —">الكلام، وأخلّي</span></span>
+              <span class="line"><span class="accent" data-en="and make the video">الفيديو يتشاف</span></span>
+              <span class="line"><span class="accent" data-en="land to the end.">لآخر ثانية.</span></span>
+            </h1>
+            <p class="hero-sub" data-en="Four years of editing and motion design: reels, talking heads, documentary episodes and ads. Arabic and English, for real clients.">
+              أربع سنين مونتاج وموشن جرافيك: ريلز، توكينج هيد، حلقات وثائقية وإعلانات. عربي وإنجليزي، لعملاء حقيقيين.
+            </p>
+            <div class="hero-cta">
+              <a class="btn" href="#work" data-en="See the work">شوف الأعمال</a>
+              <a class="btn ghost" href="#prices" data-en="Prices &amp; services">الأسعار والخدمات</a>
+            </div>
+          </div>
+
+          <figure class="reel">
+            <div class="reel-frame">
+              <video class="reel-video" id="reel" autoplay muted loop playsinline preload="metadata" poster="assets/img/reel-poster.jpg">
+                <source src="assets/video/reel-web.mp4" type="video/mp4">
+              </video>
+              <span class="reel-corner tl"></span><span class="reel-corner tr"></span>
+              <span class="reel-corner bl"></span><span class="reel-corner br"></span>
+              <div class="reel-hud">
+                <span class="reel-tag" data-en="Showreel">الريل</span>
+                <span class="reel-time" id="reelTime">00:00:00:00</span>
+              </div>
+              <div class="reel-progress"><i id="reelProg"></i></div>
+            </div>
+            <figcaption>
+              <span data-en="24 seconds · 1080p · Premiere Pro">٢٤ ثانية · 1080p · بريمير</span>
+              <span class="rec" aria-hidden="true"></span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="chapters" aria-hidden="true">
+          <span class="ch" data-i="0"><b>01</b> <span data-en="Real work for real clients">شغل حقيقي لعملاء</span></span>
+          <span class="ch" data-i="1"><b>02</b> <span data-en="Cut on the beat of the voice">قص على نبض الكلام</span></span>
+          <span class="ch" data-i="2"><b>03</b> <span data-en="Graphics that explain, not decorate">جرافيك بيشرح، مش بيزيّن</span></span>
+        </div>
+
+        <div class="scroll-hint" aria-hidden="true"><span data-en="Scroll">انزل</span><i></i></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STATS ============ -->
+  <section class="stats">
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-in">
+        <span>Premiere Pro</span><em>·</em><span>After Effects</span><em>·</em><span>Photoshop</span><em>·</em><span>Illustrator</span><em>·</em><span>Audition</span><em>·</em><span>CapCut</span><em>·</em>
+        <span>Premiere Pro</span><em>·</em><span>After Effects</span><em>·</em><span>Photoshop</span><em>·</em><span>Illustrator</span><em>·</em><span>Audition</span><em>·</em><span>CapCut</span><em>·</em>
+      </div>
+    </div>
+    <div class="wrap"><div class="stats-grid">
+      <div class="stat rv"><b class="stat-num" data-count="4" data-en="4">٤</b><span data-en="years editing">سنين مونتاج</span></div>
+      <div class="stat rv"><b class="stat-num" data-count="150" data-prefix="+" data-en="+150">+١٥٠</b><span data-en="projects delivered">مشروع منجز</span></div>
+      <div class="stat rv"><b class="stat-num" data-count="50" data-prefix="+" data-en="+50">+٥٠</b><span data-en="clients worked with">عميل اشتغلت معاه</span></div>
+      <div class="stat rv"><b class="stat-num" data-count="2" data-en="2">٢</b><span data-en="languages: Arabic &amp; English">لغة: عربي وإنجليزي</span></div>
+    </div></div>
+  </section>
+
+  <!-- ============ CRAFT ============ -->
+  <section class="band craft" id="craft">
+    <div class="wrap">
+      <header class="shead">
+        <p class="kicker"><span data-en="02">٠٢</span> / <span data-en="The craft">الطريقة</span></p>
+        <h2><span data-en="From raw footage">من المادة الخام</span> <em data-en="to the master.">لماستر جاهز.</em></h2>
+        <p class="slead" data-en="Every project goes through six stages. The order isn't detail work — it's the difference between a video that holds together and one that just piles up.">
+          كل مشروع بيعدّي على ست مراحل. الترتيب مش تفاصيل، هو الفرق بين فيديو مترتب وفيديو متراكم.
+        </p>
+      </header>
+
+      <div class="craft-body">
+        <div class="monitor" id="monitor" data-stage="0" aria-hidden="true">
+          <div class="mon-head"><span class="mon-dot"></span><span class="mon-name" id="monName">الفيرست كت</span><span class="mon-tc" id="monTc">00:00:04:12</span></div>
+          <div class="mon-screen">
+            <div class="vis vis-cut">
+              <i style="--x:0;--w:26"></i><i style="--x:26;--w:18"></i><i style="--x:44;--w:30"></i><i style="--x:74;--w:26"></i>
+              <span class="cut-line"></span>
+            </div>
+            <div class="vis vis-rhythm"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="vis vis-text"><span class="ttl">الكلمة</span><span class="ttl t2">بتتقرأ</span></div>
+            <div class="vis vis-gfx"><span class="ring r1"></span><span class="ring r2"></span><span class="ring r3"></span><span class="pin p1"></span><span class="pin p2"></span><span class="pin p3"></span><b class="num">١٢٤</b></div>
+            <div class="vis vis-sound"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="vis vis-color"><span class="half before"></span><span class="half after"></span><span class="divider"></span></div>
+          </div>
+          <div class="mon-foot"><span id="monHint">trim → structure</span><span class="mon-bars"><i></i><i></i><i></i></span></div>
+        </div>
+
+        <ol class="stages" id="stages">
+          <li class="stage-row" data-stage="0" data-hint="trim → structure">
+            <span class="st-tc">00:00:01</span>
+            <div class="st-body">
+              <h3><span data-en="First cut">الفيرست كت</span></h3>
+              <p data-en="I watch all the footage first, mark what's dead, and build the skeleton of the story before any polish.">بشوف المادة كلها الأول، أعلّم الزيادة، وأبني هيكل الحكاية قبل أي جماليات.</p>
+            </div>
+          </li>
+          <li class="stage-row" data-stage="1" data-hint="beat → breath">
+            <span class="st-tc">00:00:06</span>
+            <div class="st-body">
+              <h3><span data-en="Rhythm">الإيقاع</span></h3>
+              <p data-en="Cutting on the beat of the voice and the breath, not on a fixed count. Every cut has a reason.">القص على نبض الكلام والتنفس، مش على عدّاد ثابت. كل كت ليها سبب.</p>
+            </div>
+          </li>
+          <li class="stage-row" data-stage="2" data-hint="readable in a blink">
+            <span class="st-tc">00:00:11</span>
+            <div class="st-body">
+              <h3><span data-en="Type">النص</span></h3>
+              <p data-en="Arabic type that reads in half a second: size, weight, and room to breathe.">تايبوجرافي عربي يتقرأ في نص ثانية: حجم، وزن، ومساحة تنفس.</p>
+            </div>
+          </li>
+          <li class="stage-row" data-stage="3" data-hint="explain, don't decorate">
+            <span class="st-tc">00:00:16</span>
+            <div class="st-body">
+              <h3><span data-en="Graphics">الجرافيك</span></h3>
+              <p data-en="Maps, numbers and animation that explain the idea instead of decorating it.">خرائط وأرقام وأنيميشن بتشرح الفكرة، مش بتزيّنها.</p>
+            </div>
+          </li>
+          <li class="stage-row" data-stage="4" data-hint="clean → level → balance">
+            <span class="st-tc">00:00:21</span>
+            <div class="st-body">
+              <h3><span data-en="Sound">الصوت</span></h3>
+              <p data-en="Noise cleanup, levelling, and balance between the mic, the music and the silence.">تنضيف نويز، ليفل، وموازنة بين الميك والموسيقى والفراغ.</p>
+            </div>
+          </li>
+          <li class="stage-row" data-stage="5" data-hint="one grade, one look">
+            <span class="st-tc">00:00:24</span>
+            <div class="st-body">
+              <h3><span data-en="Colour">الألوان</span></h3>
+              <p data-en="Correction and one grade that unifies the image, even when the footage was shot in different places.">تصحيح وتدرّج واحد بيوحّد الصورة، حتى لو المادة متصوّرة في أماكن مختلفة.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WORK ============ -->
+  <section class="band work" id="work">
+    <div class="wrap">
+      <header class="shead">
+        <p class="kicker"><span data-en="03">٠٣</span> / <span data-en="Selected work">أعمال مختارة</span></p>
+        <h2><span data-en="Real work,">شغل حقيقي،</span> <em data-en="not samples.">مش نماذج.</em></h2>
+        <p class="slead" data-en="Everything here was made for a client. The list is short on purpose — the full archive lives on Behance and Mostaql.">
+          كل اللي هنا اتعمل لعملاء. القائمة قصيرة بقصد — الأرشيف الكامل على بيهانس ومستقل.
+        </p>
+      </header>
+
+      <div class="filters" id="filters" role="group" aria-label="فلترة الأعمال">
+        <button class="chip is-on" type="button" data-filter="all" data-en="All">الكل</button>
+        <button class="chip" type="button" data-filter="green" data-en="Green screen">جرين سكريم</button>
+        <button class="chip" type="button" data-filter="fitness" data-en="Fitness">لياقة</button>
+        <button class="chip" type="button" data-filter="other" data-en="Other">غيرها</button>
+      </div>
+
+      <div class="works" id="works">
+        <article class="card rv" data-cat="other" data-title-ar="حلقة وثائقية — جمهورية الصين" data-title-en="Documentary episode — Republic of China" data-desc-ar="خرائط وجرافيك ونصوص على مادة أرشيفية تاريخية." data-desc-en="Maps, graphics and subtitles over historical archive material.">
+          <div class="card-media">
+            <img src="assets/img/work-doc-full.png" alt="غلاف حلقة وثائقية عن جمهورية الصين — مونتاج فيديو تاريخي ووثائقي" loading="lazy">
+            <span class="card-veil"><i data-en="Open">شوف</i></span>
+            <span class="card-badge" data-en="Documentary">وثائقي</span>
+          </div>
+          <div class="card-body">
+            <h3 data-en="Documentary episode — Republic of China">حلقة وثائقية — جمهورية الصين</h3>
+            <p data-en="Maps, graphics and subtitles over historical archive material.">خرائط وجرافيك ونصوص على مادة أرشيفية تاريخية.</p>
+            <ul class="tags"><li data-en="Maps">خرائط</li><li data-en="Graphics">جرافيك</li><li data-en="Subtitles">نصوص</li></ul>
+          </div>
+        </article>
+
+        <article class="card rv" data-cat="other" data-title-ar="توكينج هيد — د. طالب" data-title-en="Talking head — Dr. Taleb" data-desc-ar="قص الغلط والوقفات، تنضيف صوت وصورة، ونصوص على الشاشة." data-desc-en="Cutting the mistakes and pauses, cleaning sound and image, on-screen text.">
+          <div class="card-media">
+            <img src="assets/img/work-talkinghead.png" alt="غلاف فيديو توكينج هيد عربي — نصوص وجرافيك" loading="lazy">
+            <span class="card-veil"><i data-en="Open">شوف</i></span>
+            <span class="card-badge" data-en="Talking head">توكينج هيد</span>
+          </div>
+          <div class="card-body">
+            <h3 data-en="Talking head — Dr. Taleb">توكينج هيد — د. طالب</h3>
+            <p data-en="Cutting the mistakes and pauses, cleaning sound and image, on-screen text.">قص الغلط والوقفات، تنضيف صوت وصورة، ونصوص على الشاشة.</p>
+            <ul class="tags"><li data-en="Edit">قص</li><li data-en="Sound">صوت</li><li data-en="Type">نصوص</li></ul>
+          </div>
+        </article>
+
+        <article class="card rv" data-cat="other" data-title-ar="BUY 2 GET 1" data-title-en="BUY 2 GET 1" data-desc-ar="إعلان منتج قصير بجرافيك على الشاشة." data-desc-en="Short product ad with graphic callouts.">
+          <div class="card-media">
+            <img src="assets/img/work-ad.png" alt="غلاف مونتاج فيديو إعلاني بالجرافيك" loading="lazy">
+            <span class="card-veil"><i data-en="Open">شوف</i></span>
+            <span class="card-badge" data-en="Ad">إعلان</span>
+          </div>
+          <div class="card-body">
+            <h3>BUY 2 GET 1</h3>
+            <p data-en="Short product ad with graphic callouts.">إعلان منتج قصير بجرافيك على الشاشة.</p>
+            <ul class="tags"><li data-en="Ad">إعلان</li><li data-en="Graphics">جرافيك</li></ul>
+          </div>
+        </article>
+
+        <article class="card card--poster rv" data-cat="other" data-title-ar="VAVO" data-title-en="VAVO" data-desc-ar="إعلان براند: إيقاع واحد، وتدرّج لوني واحد، والمنتج في مركز الصورة." data-desc-en="Brand ad: one rhythm, one grade, product kept in focus.">
+          <div class="card-media">
+            <span class="card-badge" data-en="Ad">إعلان</span>
+            <div class="poster"><b>VAVO</b><i data-en="Brand film">إعلان براند</i></div>
+            <span class="card-veil"><i data-en="Open">شوف</i></span>
+          </div>
+          <div class="card-body">
+            <h3 class="sr-only">VAVO</h3>
+            <p data-en="Brand ad: one rhythm, one grade, product kept in focus.">إعلان براند: إيقاع واحد، وتدرّج لوني واحد، والمنتج في مركز الصورة.</p>
+            <ul class="tags"><li data-en="Ad">إعلان</li><li data-en="Colour">ألوان</li></ul>
+          </div>
+        </article>
+
+        <article class="card rv" data-cat="fitness" data-title-ar="تمارين الجيم والنظام الغذائي" data-title-en="Workout &amp; Diet" data-desc-ar="برومو لياقة: قص سريع، نصوص عربية تقيلة، وجرافيك على الشاشة." data-desc-en="Fitness promo: fast cuts, heavy Arabic type, graphic callouts.">
+          <div class="card-media">
+            <img src="assets/img/work-workout.jpg" alt="غلاف برومو تمارين الجيم والنظام الغذائي" loading="lazy">
+            <span class="card-veil"><i data-en="Open">شوف</i></span>
+            <span class="card-badge" data-en="Fitness">لياقة</span>
+          </div>
+          <div class="card-body">
+            <h3 data-en="Workout &amp; Diet">تمارين الجيم والنظام الغذائي</h3>
+            <p data-en="Fitness promo: fast cuts, heavy Arabic type, graphic callouts.">برومو لياقة: قص سريع، نصوص عربية تقيلة، وجرافيك على الشاشة.</p>
+            <ul class="tags"><li data-en="Promo">برومو</li><li data-en="Type">نصوص</li><li data-en="Graphics">جرافيك</li></ul>
+          </div>
+        </article>
+
+        <article class="card rv" data-cat="green" data-title-ar="موتيڤيشنال جرين سكريم" data-title-en="Motivational green screen" data-desc-ar="برومو موتيڤيشنال: جرافيك متحرك ونصوص على خلفية جرين سكريم." data-desc-en="Motivational promo: animated graphics and type over a green screen.">
+          <div class="card-media">
+            <img src="assets/img/work-greenscreen.jpg" alt="غلاف موتيڤيشنال جرين سكريم — مونتاج وجرافيك" loading="lazy">
+            <span class="card-veil"><i data-en="Open">شوف</i></span>
+            <span class="card-badge" data-en="Green screen">جرين سكريم</span>
+          </div>
+          <div class="card-body">
+            <h3 data-en="Motivational green screen">موتيڤيشنال جرين سكريم</h3>
+            <p data-en="Motivational promo: animated graphics and type over a green screen.">برومو موتيڤيشنال: جرافيك متحرك ونصوص على خلفية جرين سكريم.</p>
+            <ul class="tags"><li data-en="Motion">موشن</li><li data-en="Type">نصوص</li><li data-en="Graphics">جرافيك</li></ul>
+          </div>
+        </article>
+      </div>
+
+      <p class="works-note" data-en="More on Behance and Mostaql — links at the bottom.">فيه أكتر على بيهانس ومستقل — الروابط تحت.</p>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="band services" id="services">
+    <div class="wrap">
+      <header class="shead">
+        <p class="kicker"><span data-en="04">٠٤</span> / <span data-en="Services">الخدمات</span></p>
+        <h2><span data-en="What I can do">اللي أقدر أعمله</span> <em data-en="for you.">معاك.</em></h2>
+        <p class="slead" data-en="From a single reel to a full long-form episode, plus the pieces around the video that decide whether it gets watched.">
+          من ريل واحد لحلقة لونج فورم كاملة، ومعاهم الحاجات اللي بتحدد إذا الفيديو هيتشاف ولا لأ.
+        </p>
+      </header>
+
+      <div class="svc-grid">
+        <article class="svc rv">
+          <span class="svc-n">01</span>
+          <h3 data-en="Short form video">فيديو شورت فورم</h3>
+          <p data-en="Bite-sized, high-impact edits built to grab attention on Reels, Shorts and TikTok.">مونتاج قصير عالي التأثير مصمم يشد الانتباه على ريلز وشورتس وتيك توك.</p>
+          <span class="svc-line" aria-hidden="true"></span>
+        </article>
+        <article class="svc rv">
+          <span class="svc-n">02</span>
+          <h3 data-en="Long form video">فيديو لونج فورم</h3>
+          <p data-en="Tutorials, interviews and vlogs turned into one cohesive, watchable episode.">دروس ومقابلات وفلوجات بتتحول لحلقة واحدة مترتبة ومسهلة للمشاهدة.</p>
+          <span class="svc-line" aria-hidden="true"></span>
+        </article>
+        <article class="svc rv">
+          <span class="svc-n">03</span>
+          <h3 data-en="Thumbnail design">تصميم ثامبنيل</h3>
+          <p data-en="The first impression of the video: a thumbnail that earns the click in a crowded feed.">أول انطباع للفيديو: ثامبنيل بيكسب الكليك وسط زحمة الفيد.</p>
+          <span class="svc-line" aria-hidden="true"></span>
+        </article>
+        <article class="svc rv">
+          <span class="svc-n">04</span>
+          <h3 data-en="SEO optimization">تحسين الظهور (SEO)</h3>
+          <p data-en="Titles, descriptions and tags tuned so the right audience actually finds the video.">العنوان والوصف والتاجز مضبوطين عشان الجمهور الصح يلاقي الفيديو.</p>
+          <span class="svc-line" aria-hidden="true"></span>
+        </article>
+        <article class="svc rv">
+          <span class="svc-n">05</span>
+          <h3 data-en="Consulting">استشارات</h3>
+          <p data-en="Not sure where to start? We sort the idea, the content plan and the approach together.">مش عارف تبدأ منين؟ نرتّب الفكرة وخطة المحتوى والطريقة سوا.</p>
+          <span class="svc-line" aria-hidden="true"></span>
+        </article>
+        <article class="svc svc--cta rv">
+          <h3 data-en="Something else?">حاجة تانية؟</h3>
+          <p data-en="Motion graphics packages, rush delivery, extra formats — quoted per project.">باقات موشن جرافيك، تسليم مستعجل، نسخ بمقاسات زيادة — بتتسعّر لكل مشروع.</p>
+          <a class="svc-link" href="#contact" data-en="Message me">كلّمني</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRICES ============ -->
+  <section class="band prices" id="prices">
+    <div class="wrap">
+      <header class="shead">
+        <p class="kicker"><span data-en="05">٠٥</span> / <span data-en="Pricing">الأسعار</span></p>
+        <h2><span data-en="Clear prices,">أسعار واضحة،</span> <em data-en="no haggling.">من غير لف ودوران.</em></h2>
+        <p class="slead" data-en="Prices in USD, per project. Delivery counts from the moment I have the full footage. Need something outside these? Message me.">
+          الأسعار بالدولار، لكل مشروع. المدة بتبدأ من استلام المادة كاملة. محتاج حاجة برّه الباقات؟ كلّمني.
+        </p>
+      </header>
+
+      <div class="price-grid">
+        <div class="price-col rv">
+          <div class="pc-head"><h3 data-en="Reels">ريلز</h3><span class="pc-note" data-en="vertical, built for social">عمودي، لسوشيال</span></div>
+          <ul class="tiers">
+            <li><b>$15</b><div><span data-en="1 video, up to 30s">فيديو واحد لحد ٣٠ ثانية</span><small><span data-en="2 days">يومين</span><span data-en="1 revision">مراجعة واحدة</span></small></div></li>
+            <li><b>$40</b><div><span data-en="3 videos, 30s each">٣ فيديوهات ٣٠ ثانية</span><small><span data-en="3 days">٣ أيام</span><span data-en="2 revisions">مراجعتين</span></small></div></li>
+            <li><b>$75</b><div><span data-en="5 videos, up to 60s">٥ فيديوهات لحد ٦٠ ثانية</span><small><span data-en="5 days">٥ أيام</span><span data-en="3 revisions">٣ مراجعات</span></small></div></li>
+          </ul>
+        </div>
+
+        <div class="price-col rv">
+          <div class="pc-head"><h3 data-en="Talking head">توكينج هيد</h3><span class="pc-note" data-en="clean cut + subtitles">قص نظيف + نصوص</span></div>
+          <ul class="tiers">
+            <li><b>$25</b><div><span data-en="up to 60s">لحد ٦٠ ثانية</span><small><span data-en="2 days">يومين</span><span data-en="1 revision">مراجعة واحدة</span></small></div></li>
+            <li><b>$60</b><div><span data-en="up to 3 minutes">لحد ٣ دقايق</span><small><span data-en="3 days">٣ أيام</span><span data-en="2 revisions">مراجعتين</span></small></div></li>
+            <li><b>$90</b><div><span data-en="up to 6 minutes">لحد ٦ دقايق</span><small><span data-en="4 days">٤ أيام</span><span data-en="3 revisions">٣ مراجعات</span></small></div></li>
+          </ul>
+        </div>
+
+        <div class="price-col rv">
+          <div class="pc-head"><h3 data-en="YouTube / podcast">يوتيوب / بودكاست</h3><span class="pc-note" data-en="long form">لونج فورم</span></div>
+          <ul class="tiers">
+            <li><b>$150</b><div><span data-en="up to 20 minutes">لحد ٢٠ دقيقة</span><small><span data-en="5 days">٥ أيام</span><span data-en="2 revisions">مراجعتين</span></small></div></li>
+            <li><b>$200</b><div><span data-en="up to 30 minutes">لحد ٣٠ دقيقة</span><small><span data-en="7 days">٧ أيام</span><span data-en="2 revisions">مراجعتين</span></small></div></li>
+            <li><b>$350</b><div><span data-en="up to 60 minutes">لحد ٦٠ دقيقة</span><small><span data-en="10 days">١٠ أيام</span><span data-en="3 revisions">٣ مراجعات</span></small></div></li>
+          </ul>
+        </div>
+      </div>
+      <p class="price-foot" data-en="Rush delivery, extra formats and motion-graphics packages are quoted per project.">التسليم المستعجل، النسخ بمقاسات زيادة، وباقات الموشن جرافيك بتتسعّر لكل مشروع لوحده.</p>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section class="band skills" id="skills">
+    <div class="wrap">
+      <header class="shead shead--tight">
+        <p class="kicker"><span data-en="06">٠٦</span> / <span data-en="Skills">المهارات</span></p>
+        <h2><span data-en="What I bring">اللي بجيبه</span> <em data-en="to the table.">معايا للشغل.</em></h2>
+      </header>
+    </div>
+    <div class="skill-marquee" aria-hidden="true">
+      <div class="skill-in">
+        <span data-en="Storytelling">الحكي</span><span data-en="Scriptwriting">كتابة سكريبت</span><span data-en="Color Correction">تصحيح ألوان</span><span data-en="Audio Mixing">ميكس صوت</span><span data-en="Motion Design">موشن ديزاين</span><span data-en="Transitions &amp; Effects">انتقالات ومؤثرات</span><span data-en="Graphic Design">تصميم جرافيك</span><span data-en="Content Strategy">استراتيجية محتوى</span><span data-en="Branding">براندنج</span><span data-en="Social Media Optimization">تحسين سوشيال</span><span data-en="SEO Optimization">SEO</span><span data-en="Problem Solving">حل مشاكل</span><span data-en="Time Management">إدارة وقت</span>
+        <span data-en="Storytelling">الحكي</span><span data-en="Scriptwriting">كتابة سكريبت</span><span data-en="Color Correction">تصحيح ألوان</span><span data-en="Audio Mixing">ميكس صوت</span><span data-en="Motion Design">موشن ديزاين</span><span data-en="Transitions &amp; Effects">انتقالات ومؤثرات</span><span data-en="Graphic Design">تصميم جرافيك</span><span data-en="Content Strategy">استراتيجية محتوى</span><span data-en="Branding">براندنج</span><span data-en="Social Media Optimization">تحسين سوشيال</span><span data-en="SEO Optimization">SEO</span><span data-en="Problem Solving">حل مشاكل</span><span data-en="Time Management">إدارة وقت</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="band quotes" id="quotes">
+    <div class="wrap">
+      <header class="shead">
+        <p class="kicker"><span data-en="07">٠٧</span> / <span data-en="Clients">العملاء</span></p>
+        <h2><span data-en="What clients">اللي العملاء</span> <em data-en="actually said.">قالوه فعلاً.</em></h2>
+        <p class="slead" data-en="Real reviews from real clients — the same ones on my Framer site and freelance profiles.">
+          تقييمات حقيقية من عملاء حقيقيين — نفس اللي على موقعي ومنصات العمل الحر.
+        </p>
+      </header>
+
+      <div class="q-grid">
+        <figure class="quote rv">
+          <blockquote>صراحة هذه أول مرة أتعامل مع محمد ولفت انتباهي درجة المهنية العالية، المرونة والسرعة وكذلك اللمسة الفنية التي يضيفها إلى العمل، كل الاحترام عزيزي، سعدت بالتعامل معك ومؤكد أنها لن تكون آخر مرة</blockquote>
+          <figcaption><b>idkeidek Taleb</b><span data-en="Communication Specialist">أخصائي تواصل</span></figcaption>
+        </figure>
+        <figure class="quote rv">
+          <blockquote>ممتاز، وشغل مرتب كالعادة! 👏 التزام واحترافية في التنفيذ، واهتمام واضح بأدق التفاصيل. النتيجة دائمًا بتكون على مستوى التوقعات، والتعامل راقٍ وسلس من البداية للنهاية. تجربة رائعة، وبالتأكيد مش آخر تعامل بيننا. أنصح بالتعامل معه بشدة! ⭐</blockquote>
+          <figcaption><b>Abdulla Al-Ansari</b><span data-en="Fitness Coach">مدرب لياقة</span></figcaption>
+        </figure>
+        <figure class="quote rv">
+          <blockquote>عمل سريع واحترافية عالية، يتميز بسرعة الإنجاز وجودة التنفيذ، مع خدمة ممتازة وتعاون راقٍ واهتمام بالتفاصيل. تجربة رائعة بكل المقاييس، وأنصح بالتعامل معه بشدة. ⭐👏</blockquote>
+          <figcaption><b>Lmya</b><span data-en="Content Creator">صانعة محتوى</span></figcaption>
+        </figure>
+        <figure class="quote rv">
+          <blockquote>الشغل مع محمد perfect من أفضل من اشتغلت معهم</blockquote>
+          <figcaption><b>Mayada Alhag</b><span data-en="Content Creator">صانعة محتوى</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="band about" id="about">
+    <div class="wrap about-grid">
+      <div class="about-text">
+        <p class="kicker"><span data-en="08">٠٨</span> / <span data-en="About">عني</span></p>
+        <h2><span data-en="I'm Mohammed Aziz.">أنا محمد عزيز.</span> <em data-en="Video editor &amp; motion designer.">مونتير وموشن جرافيك.</em></h2>
+        <p data-en="Electronics and communications engineer, graduated 2025 — and a video editor and motion designer since 2022. I work with clients across the Middle East on Arabic and English content: reels, talking heads, documentary episodes and ads.">
+          مهندس إلكترونيات (اتصالات) متخرج ٢٠٢٥ — ومونتير وموشن جرافيك من ٢٠٢٢. بشتغل مع عملاء في الشرق الأوسط على محتوى عربي وإنجليزي: ريلز، توكينج هيد، حلقات وثائقية، وإعلانات.
+        </p>
+        <p data-en="I don't use background music as a crutch: I fix the sound first, then the picture has room to land.">
+          مش بستعمل الموسيقى كحشو: بنضّف الصوت الأول، وبعدين الصورة بتلاقي مساحتها.
+        </p>
+        <ul class="facts">
+          <li><span data-en="Tools">الأدوات</span><b>Premiere Pro · After Effects · Photoshop · Illustrator · Audition · CapCut</b></li>
+          <li><span data-en="Languages">اللغات</span><b data-en="Arabic (native) · English (B2)">عربي (أم) · إنجليزي (B2)</b></li>
+          <li><span data-en="Based in">مكان الشغل</span><b data-en="Egypt — remote for the region">مصر — ريموت للمنطقة</b></li>
+        </ul>
+      </div>
+      <aside class="about-card">
+        <div class="ac-top"><span class="ac-dot"></span><span data-en="Timeline">التايم لاين</span></div>
+        <ol class="ac-list">
+          <li><b>2022</b><span data-en="Started editing as a freelancer">بداية المونتاج فريلانس</span></li>
+          <li><b>2025</b><span data-en="B.Sc. Electronics &amp; Communications">بكالوريوس هندسة إلكترونيات واتصالات</span></li>
+          <li class="now"><b>2026</b><span data-en="150+ projects for clients across the region">+١٥٠ مشروع لعملاء في المنطقة</span></li>
+        </ol>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="band contact" id="contact">
+    <div class="wrap">
+      <p class="kicker"><span data-en="09">٠٩</span> / <span data-en="Contact">تواصل</span></p>
+      <h2 class="contact-title">
+        <span data-en="Got footage">عندك مادة</span>
+        <em data-en="that needs a cut?">محتاجة مونتاج؟</em>
+      </h2>
+      <p class="contact-sub" data-en="Send the footage or the idea. I'll come back with a price and a delivery date — or book a free discovery call first.">ابعت المادة أو الفكرة، وهرد عليك بالسعر ومدة التسليم — أو احجز مكالمة تعريفية مجانية الأول.</p>
+      <a class="mail" href="mailto:mohammedaziz.eg@gmail.com">
+        <span>mohammedaziz.eg@gmail.com</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <ul class="socials">
+        <li><a href="https://www.linkedin.com/in/mohammed-aziz-8a527a28b/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://www.behance.net/65062d65" target="_blank" rel="noopener">Behance</a></li>
+        <li><a href="https://mostaql.com/u/m_3ziz/portfolio" target="_blank" rel="noopener">مستقل</a></li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="معاينة العمل">
+  <button class="lb-close" id="lbClose" type="button" aria-label="إغلاق">×</button>
+  <figure class="lb-fig">
+    <div class="lb-media"><img id="lbImg" src="" alt=""></div>
+    <figcaption><h3 id="lbTitle"></h3><p id="lbDesc"></p></figcaption>
+  </figure>
+</div>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span class="foot-brand"><img class="logo logo--sm" src="assets/img/logo-mohammed-aziz.svg" alt="Mohammed Aziz" width="104" height="9"><span>© <span id="year">2026</span> — <span data-en="Mohammed Aziz">محمد عزيز</span></span></span>
+    <span class="foot-note" data-en="Video editor &amp; motion designer">مونتير وموشن جرافيك</span>
+    <a href="#top" class="to-top" data-en="Back to top">فوق</a>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
